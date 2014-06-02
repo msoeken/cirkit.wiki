@@ -2,8 +2,8 @@
 
 * [Mini Hello World addon](https://github.com/msoeken/revkit-addon-mini)
 * [RevLib benchmarks](https://github.com/msoeken/revkit-addon-revlib)
-* [Algorithms based on formal methods (so far exact synthesis)](https://github.com/msoeken/revkit-addon-formal)
-* [Python bindings](https://github.com/msoeken/revkit-addon-python-bindings)
+* [Algorithms based on formal methods](https://github.com/msoeken/revkit-addon-formal) (so far exact synthesis)
+* [Python bindings](https://github.com/msoeken/revkit-addon-python-bindings) (currently broken)
 
 ## Planned addons
 
