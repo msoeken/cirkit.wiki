@@ -3,17 +3,19 @@
 * [Mini Hello World addon](https://github.com/msoeken/revkit-addon-mini)
 * [RevLib benchmarks](https://github.com/msoeken/revkit-addon-revlib)
 * [Algorithms based on formal methods](https://github.com/msoeken/revkit-addon-formal) (so far exact synthesis)
-* [Python bindings](https://github.com/msoeken/revkit-addon-python-bindings) (currently broken)
 
 ## Planned addons
 
+* Quantum circuits and algorithms
+* SyReC
 * Command line tools for algorithms (python and maybe also C++)
-* RevKit GUI
 * Development module with helper scripts to add new algorithms and example programs
 * Addon management
-* SyReC
-* Quantum circuits and algorithms
 * Documentation
+
+## Discontinued addons
+
+* [Python bindings](https://github.com/msoeken/revkit-addon-python-bindings) (currently broken)
 
 ## Install with custom boost
 
