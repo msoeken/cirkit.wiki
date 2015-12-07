@@ -58,5 +58,3 @@ For performing experimental evaluations, the following workflow is suggested. Cr
     $ ./make_script.cs experiments.cs
     $ cirkit -f experiments.cs -l experiments.log
     $ ./make_table.cs experiments.log
-
-## Interfacing with ABC
